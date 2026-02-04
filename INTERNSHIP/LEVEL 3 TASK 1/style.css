@@ -1,0 +1,46 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.gallery img {
+  width: 120px;
+  height: 80px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+  transition: transform 0.3s;
+}
+
+.gallery img:hover {
+  transform: scale(1.1);
+}
+
+.lightbox {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: none;
+  align-items: center;
+  justify-content: center;
+}
+
+.lightbox img {
+  width: 400px;
+  border-radius: 10px;
+}
+
+.lightbox:target {
+  display: flex;
+}
+
+.lightbox a {
+  position: absolute;
+  top: 20px;
+  right: 30px;
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+}
